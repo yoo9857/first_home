@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>우주과학 탐구실</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <canvas id="stars"></canvas>
+
+  <header>
+    <nav>
+      <div class="logo">🪐 우주과학 <span>탐구실</span></div>
+      <ul>
+        <li><a href="solar.html">태양계</a></li>
+        <li><a href="solar3d.html">태양계 3D</a></li>
+        <li><a href="#stars-galaxy">별과 은하</a></li>
+        <li><a href="#blackhole">블랙홀</a></li>
+        <li><a href="#explore">우주 탐사</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <div class="layout">
+    <main>
+      <section class="hero">
+        <div class="tag">SPACE SCIENCE</div>
+        <h1>밤하늘 너머,<br>우주의 원리를 탐구해요</h1>
+        <p>태양계부터 은하, 블랙홀, 우주 탐사까지. 우주과학의 핵심 개념을 쉽게 정리하고 문제로 확인해 봐요.</p>
+      </section>
+
+      <h2 class="section-title">탐구 주제</h2>
+      <section class="topics">
+        <a class="topic" id="solar" href="solar.html">
+          <div class="icon">☀️</div>
+          <h2>태양계</h2>
+          <p>태양과 8개의 행성, 위성, 소행성대와 혜성이 어떻게 움직이는지 알아봐요.</p>
+          <span class="more">자세히 보기 →</span>
+        </a>
+        <article class="topic" id="stars-galaxy">
+          <div class="icon">✨</div>
+          <h2>별과 은하</h2>
+          <p>별은 어떻게 태어나고 죽을까요? 우리 은하와 수천억 개의 은하를 살펴봐요.</p>
+        </article>
+        <article class="topic" id="blackhole">
+          <div class="icon">🕳️</div>
+          <h2>블랙홀</h2>
+          <p>빛조차 빠져나올 수 없는 천체. 사건의 지평선과 중력의 비밀을 풀어봐요.</p>
+        </article>
+        <article class="topic" id="explore">
+          <div class="icon">🚀</div>
+          <h2>우주 탐사</h2>
+          <p>아폴로부터 제임스 웹 우주망원경, 누리호까지 인류의 우주 도전을 따라가요.</p>
+        </article>
+      </section>
+    </main>
+
+    <aside>
+      <div class="aside-head">
+        <h3 data-quiz-title>🧩 오늘의 우주 문제</h3>
+        <div class="score">점수 <b id="score">0</b> / <span id="total">0</span></div>
+      </div>
+      <div id="quiz-list"></div>
+      <button class="reset" id="reset">다시 풀기</button>
+    </aside>
+  </div>
+
+  <footer>© 2026 우주과학 탐구실</footer>
+
+  <script src="js/stars.js"></script>
+  <script src="js/quiz-data-home.js"></script>
+  <script src="js/quiz.js"></script>
+</body>
+</html>

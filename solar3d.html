@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>태양계 3D · 우주과학 탐구실</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/solar3d.css">
+</head>
+<body class="page-3d">
+  <header>
+    <nav>
+      <a class="logo" href="index.html">🪐 우주과학 <span>탐구실</span></a>
+      <ul>
+        <li><a href="solar.html">태양계</a></li>
+        <li><a href="solar3d.html" class="active">태양계 3D</a></li>
+        <li><a href="index.html#stars-galaxy">별과 은하</a></li>
+        <li><a href="index.html#blackhole">블랙홀</a></li>
+        <li><a href="index.html#explore">우주 탐사</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- 3D 우주 무대: 캔버스는 main.js 가 맨 앞에 넣어요 -->
+  <section class="s3d" id="solar3d-stage">
+    <div class="s3d-loading" id="s3d-loading">
+      <div class="spinner"></div>
+      우주를 만드는 중이에요…
+    </div>
+
+    <div class="s3d-labels" id="s3d-labels"></div>
+
+    <div class="s3d-top">
+      <a class="back" href="index.html">← 홈으로</a>
+      <h1>태양계 3D</h1>
+      <p class="s3d-hint">드래그: 회전 · 휠: 확대/축소 · 행성 클릭: 따라가기 · Esc: 전체 보기</p>
+      <p class="s3d-hint">※ 크기와 거리는 한눈에 보이게 줄였어요. 공전 속도와 자전축 기울기는 실제 비율이에요.</p>
+    </div>
+
+    <nav class="s3d-list" id="s3d-list" aria-label="천체 선택"></nav>
+
+    <aside class="s3d-info" id="s3d-info" hidden>
+      <button class="modal-close s3d-info-close" id="s3d-info-close" type="button" aria-label="닫기">✕</button>
+      <div class="s3d-info-emoji" id="s3d-info-emoji"></div>
+      <h2 id="s3d-info-name"></h2>
+      <p id="s3d-info-desc"></p>
+      <dl id="s3d-info-facts"></dl>
+      <p class="s3d-note">1 AU = 태양과 지구 사이의 거리 (약 1억 5천만 km)</p>
+    </aside>
+
+    <div class="s3d-bar">
+      <div class="s3d-speed" id="s3d-speed" role="group" aria-label="시간 속도">
+        <button type="button" data-speed="0" aria-label="멈춤">⏸</button>
+        <button type="button" data-speed="1">1일/초</button>
+        <button type="button" data-speed="10" class="active">10일/초</button>
+        <button type="button" data-speed="100">100일/초</button>
+      </div>
+      <label class="s3d-toggle"><input type="checkbox" id="s3d-orbits" checked> 궤도</label>
+      <label class="s3d-toggle"><input type="checkbox" id="s3d-labels-toggle" checked> 이름</label>
+      <button class="s3d-home" id="s3d-home" type="button">🔭 전체 보기</button>
+      <span class="s3d-time" id="s3d-time">경과 0일</span>
+    </div>
+  </section>
+
+  <!-- Three.js r147 (파일을 더블클릭해서 열어도 동작하는 일반 스크립트 버전) -->
+  <script src="https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/three@0.147.0/examples/js/controls/OrbitControls.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/three@0.147.0/examples/js/shaders/CopyShader.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/three@0.147.0/examples/js/shaders/LuminosityHighPassShader.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/three@0.147.0/examples/js/postprocessing/Pass.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/three@0.147.0/examples/js/postprocessing/EffectComposer.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/three@0.147.0/examples/js/postprocessing/RenderPass.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/three@0.147.0/examples/js/postprocessing/ShaderPass.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/three@0.147.0/examples/js/postprocessing/MaskPass.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/three@0.147.0/examples/js/postprocessing/UnrealBloomPass.js"></script>
+
+  <!-- 우리 코드 -->
+  <script src="js/solar3d/data.js"></script>
+  <script src="js/solar3d/textures.js"></script>
+  <script src="js/solar3d/main.js"></script>
+</body>
+</html>

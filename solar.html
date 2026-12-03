@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>태양계 · 우주과학 탐구실</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <canvas id="stars"></canvas>
+
+  <header>
+    <nav>
+      <a class="logo" href="index.html">🪐 우주과학 <span>탐구실</span></a>
+      <ul>
+        <li><a href="solar.html" class="active">태양계</a></li>
+        <li><a href="solar3d.html">태양계 3D</a></li>
+        <li><a href="index.html#stars-galaxy">별과 은하</a></li>
+        <li><a href="index.html#blackhole">블랙홀</a></li>
+        <li><a href="index.html#explore">우주 탐사</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <div class="layout layout-full">
+    <main>
+      <a class="back" href="index.html">← 홈으로</a>
+
+      <section class="hero">
+        <div class="tag">SOLAR SYSTEM</div>
+        <h1>☀️ 태양계</h1>
+        <p>태양을 중심으로 8개의 행성과 위성, 소행성, 혜성이 함께 도는 우리의 우주 동네예요. 태양에서 가까운 순서대로 행성을 만나 봐요.</p>
+      </section>
+
+      <nav class="tabs" role="tablist" aria-label="행성 종류">
+        <button class="tab" role="tab" data-tab="terrestrial">🪨 지구형 행성</button>
+        <button class="tab" role="tab" data-tab="jovian">🪐 목성형 행성</button>
+      </nav>
+
+      <div class="tab-panel" id="terrestrial" role="tabpanel">
+      <h2 class="section-title">지구형 행성 <small>단단한 암석으로 된 안쪽 행성</small></h2>
+      <section class="topics grid-2">
+        <article class="topic planet clickable" data-modal-open="quiz-modal" data-quiz="solar" data-sfx="warp" role="button" tabindex="0">
+          <div class="icon">🪨</div>
+          <h2>수성</h2>
+          <p>태양에서 가장 가깝고, 태양계에서 가장 작은 행성이에요. 대기가 거의 없어 낮과 밤의 온도 차가 매우 커요.</p>
+          <ul class="planet-meta"><li>순서 1번째</li><li>위성 0개</li></ul>
+          <span class="more">🧩 태양계 문제 풀기 →</span>
+        </article>
+        <article class="topic planet clickable" data-modal-open="quiz-modal" data-quiz="venus" role="button" tabindex="0">
+          <div class="icon">🌕</div>
+          <h2>금성</h2>
+          <p>두꺼운 이산화탄소 대기의 온실효과로 표면이 약 460°C인, 태양계에서 가장 뜨거운 행성이에요.</p>
+          <ul class="planet-meta"><li>순서 2번째</li><li>위성 0개</li></ul>
+          <span class="more">🧩 금성 문제 풀기 →</span>
+        </article>
+        <article class="topic planet">
+          <div class="icon">🌍</div>
+          <h2>지구</h2>
+          <p>표면에 액체 상태의 물이 있고, 지금까지 생명체가 확인된 유일한 행성이에요.</p>
+          <ul class="planet-meta"><li>순서 3번째</li><li>위성 1개</li></ul>
+        </article>
+        <article class="topic planet">
+          <div class="icon">🔴</div>
+          <h2>화성</h2>
+          <p>표면의 산화철(녹) 때문에 붉게 보여요. 태양계에서 가장 높은 화산인 올림푸스 산이 있어요.</p>
+          <ul class="planet-meta"><li>순서 4번째</li><li>위성 2개</li></ul>
+        </article>
+      </section>
+      </div>
+
+      <div class="tab-panel" id="jovian" role="tabpanel">
+      <h2 class="section-title">목성형 행성 <small>기체와 얼음으로 된 바깥쪽 거대 행성</small></h2>
+      <section class="topics grid-2">
+        <article class="topic planet">
+          <div class="icon">🟠</div>
+          <h2>목성</h2>
+          <p>태양계에서 가장 큰 행성으로, 지름이 지구의 약 11배예요. 거대한 폭풍인 대적점이 있어요.</p>
+          <ul class="planet-meta"><li>순서 5번째</li><li>위성 90개 이상</li></ul>
+        </article>
+        <article class="topic planet">
+          <div class="icon">🪐</div>
+          <h2>토성</h2>
+          <p>얼음과 암석 조각으로 된 뚜렷한 고리가 있어요. 평균 밀도가 물보다 낮은 행성이에요.</p>
+          <ul class="planet-meta"><li>순서 6번째</li><li>위성 100개 이상</li></ul>
+        </article>
+        <article class="topic planet">
+          <div class="icon">🔵</div>
+          <h2>천왕성</h2>
+          <p>자전축이 약 98° 기울어져 있어 옆으로 누운 채 태양 주위를 돌아요.</p>
+          <ul class="planet-meta"><li>순서 7번째</li><li>위성 28개 이상</li></ul>
+        </article>
+        <article class="topic planet">
+          <div class="icon">💙</div>
+          <h2>해왕성</h2>
+          <p>태양에서 가장 먼 행성이에요. 태양계에서 가장 강한 바람이 부는 곳으로 알려져 있어요.</p>
+          <ul class="planet-meta"><li>순서 8번째</li><li>위성 16개 이상</li></ul>
+        </article>
+      </section>
+      </div>
+    </main>
+  </div>
+
+  <footer>© 2026 우주과학 탐구실</footer>
+
+  <!-- 문제 팝업 (수성·금성 카드를 누르면 열려요) — 한 문제씩 넘기는 슬라이드형 -->
+  <div class="modal" id="quiz-modal" hidden>
+    <div class="modal-box" role="dialog" aria-modal="true" aria-labelledby="quiz-modal-title">
+      <div class="modal-head">
+        <h3 id="quiz-modal-title" data-quiz-title>🧩 태양계 문제</h3>
+        <div class="score">점수 <b id="score">0</b> / <span id="total">0</span></div>
+        <button class="modal-close" data-modal-close aria-label="닫기">✕</button>
+      </div>
+      <div id="quiz-list" class="slides" data-mode="slide"></div>
+      <div class="slide-nav">
+        <button class="slide-btn" type="button" data-slide-prev>← 이전</button>
+        <div class="slide-dots" id="slide-dots"></div>
+        <button class="slide-btn primary" type="button" data-slide-next>다음 →</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/stars.js"></script>
+  <script src="js/tabs.js"></script>
+  <script src="js/modal.js"></script>
+  <script src="js/sfx.js"></script>
+  <script src="js/quiz-data-solar.js"></script>
+  <script src="js/quiz.js"></script>
+</body>
+</html>
